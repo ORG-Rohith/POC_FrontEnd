@@ -1,0 +1,7 @@
+{
+  "users": [
+    { "firstName": "Rohith", "lastName": "Rohith", "email": "rohith@gmail.com", "phone": "9999999999", "status": "Active" },
+    { "firstName": "John", "lastName": "Rohith", "email": "john@gmail.com", "phone": "9999999999", "status": "Inactive" },
+    { "firstName": "Priya", "lastName": "Rohith", "email": "priya@gmail.com", "phone": "9999999999", "status": "Active" }
+  ]
+}

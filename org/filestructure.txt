@@ -1,0 +1,41 @@
+auth-app/
+├─ app/
+│  ├─ layout.tsx                 # Root layout
+│  ├─ globals.css                # Tailwind styles
+│  ├─ page.tsx                   # Home page
+│
+│  ├─ login/
+│  │  └─ page.tsx                # Login UI + submit
+│
+│  ├─ register/
+│  │  └─ page.tsx                # Register UI + submit
+│
+│  └─ api/                       # (optional) Next.js API routes
+│     └─ auth/
+│        ├─ login/route.ts
+│        └─ register/route.ts
+│
+├─ components/
+│  ├─ AuthInput.tsx              # Reusable input component
+│  └─ AuthButton.tsx             # (optional) button
+│
+├─ lib/
+│  ├─ entities/
+│  │  └─ auth.ts                 # LoginRequest, RegisterRequest
+│  │
+│  ├─ api/
+│  │  └─ auth.ts                 # loginUser(), registerUser()
+│  │
+│  ├─ constants/
+│  │  └─ endpoints.ts            # Backend URLs
+│  │
+│  └─ utils/
+│     └─ storage.ts              # token helpers (later)
+│
+├─ public/
+│  └─ images/
+│
+├─ tailwind.config.ts
+├─ postcss.config.js
+├─ tsconfig.json
+└─ package.json

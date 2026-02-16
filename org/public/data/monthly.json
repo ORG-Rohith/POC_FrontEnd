@@ -1,0 +1,8 @@
+{
+  "records": [
+    { "name": "Week 1", "lastMonth": 120, "thisMonth": 150 },
+    { "name": "Week 2", "lastMonth": 140, "thisMonth": 170 },
+    { "name": "Week 3", "lastMonth": 110, "thisMonth": 160 },
+    { "name": "Week 4", "lastMonth": 160, "thisMonth": 190 }
+  ]
+}

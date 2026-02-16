@@ -1,0 +1,11 @@
+{
+  "records": [
+    { "day": "Mon", "lastWeek": 8, "thisWeek": 12 },
+    { "day": "Tue", "lastWeek": 10, "thisWeek": 15 },
+    { "day": "Wed", "lastWeek": 6, "thisWeek": 9 },
+    { "day": "Thu", "lastWeek": 12, "thisWeek": 18 },
+    { "day": "Fri", "lastWeek": 9, "thisWeek": 14 },
+    { "day": "Sat", "lastWeek": 7, "thisWeek": 11 },
+    { "day": "Sun", "lastWeek": 5, "thisWeek": 10 }
+  ]
+}
